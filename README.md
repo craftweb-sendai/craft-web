@@ -4,7 +4,7 @@
 制作サンプル（建設・電気工事／飲食店／車屋）3種類をあわせて公開しています。
 すべて静的ファイル（HTML / CSS / JavaScript）で、サーバーなしでもブラウザで開けます。
 
-- 公開URL: （GitHub Pages 公開後に追記）
+- 公開URL: https://craftweb-sendai.github.io/craft-web/
 - お問い合わせ: craftweb.sendai@gmail.com
 
 ## ファイル構成
